@@ -1,0 +1,6 @@
+{
+  "name": "Clair",
+  "description": "A minimal, frosted-glass AI chat interface with dark mode and smooth responsive animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
